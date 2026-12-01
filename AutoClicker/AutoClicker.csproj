@@ -33,7 +33,7 @@
     <Resource Include="Resources\Icons\icon_running.ico" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Serilog" Version="4.4.0">
+    <PackageReference Include="Serilog" Version="4.4.1">
       <TreatAsUsed>true</TreatAsUsed>
     </PackageReference>
     <PackageReference Include="Serilog.Sinks.Console" Version="6.1.1" />
